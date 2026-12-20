@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Design 3 baseline light scheme -->
+<resources>
+    <color name="bg">#FEF7FF</color>
+    <color name="accent">#6750A4</color>
+    <color name="text">#1D1B20</color>
+    <color name="text_dim">#49454F</color>
+    <color name="surface_container">#F3EDF7</color>
+    <color name="surface_container_high">#E6E0E9</color>
+    <color name="primary">#6750A4</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#EADDFF</color>
+    <color name="on_primary_container">#21005D</color>
+    <color name="secondary_container">#E8DEF8</color>
+    <color name="on_secondary_container">#1D192B</color>
+    <color name="outline">#79747E</color>
+    <color name="outline_variant">#CAC4D0</color>
+    <color name="ripple">#1F000000</color>
+</resources>

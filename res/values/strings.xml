@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BigPng</string>
+    <string name="open">打开图片</string>
+    <string name="open_short">切换</string>
+    <string name="welcome_subtitle">查看超大图片</string>
+    <string name="welcome_footer">支持 PNG · JPG · WebP · GIF · BMP\nHEIF · TIFF · DNG · PDF · ICO</string>
+</resources>

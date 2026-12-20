@@ -1,0 +1,18 @@
+# Build output
+/build/
+/out/
+*.apk
+*.apk.idsig
+
+# Local signing key
+/keystore/
+
+# Tooling downloaded by build.sh
+/tools/r8.jar
+/tools/*.part
+
+# IDE / OS
+.idea/
+.vscode/
+local.properties
+.DS_Store
