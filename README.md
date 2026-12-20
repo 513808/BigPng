@@ -73,7 +73,7 @@ cd BigPng
 ./build.sh
 ```
 
-产物：`out/BigPng.apk` 与 `out/BigPng-<版本>.apk`。
+产物：`out/BigPng-<版本>.apk`（每次构建只输出一个带版本号的 APK）。
 
 - SDK 路径通过 `ANDROID_HOME` 或 `ANDROID_SDK_ROOT` 指定；默认 `/usr/lib/android-sdk`。
 - 若 build-tools 里没有 `d8`，`build.sh` 会自动下载 R8/D8 到 `tools/r8.jar`（已加入 .gitignore）。

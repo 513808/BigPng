@@ -137,15 +137,16 @@ if [ ! -f "$KS" ]; then
     -dname "CN=BigPng"
 fi
 
+OUT_APK="out/BigPng-${VERSION_NAME}.apk"
+
 "$BT/apksigner" sign \
   --ks "$KS" \
   --ks-pass "pass:$KS_PASS" \
   --key-pass "pass:$KEY_PASS" \
   --ks-key-alias "$KEY_ALIAS" \
-  --out out/BigPng.apk \
+  --out "$OUT_APK" \
   build/aligned.apk
 
-cp out/BigPng.apk "out/BigPng-${VERSION_NAME}.apk"
-"$BT/apksigner" verify --verbose out/BigPng.apk
-"$AAPT2" dump badging out/BigPng.apk | head -6
+"$BT/apksigner" verify --verbose "$OUT_APK"
+"$AAPT2" dump badging "$OUT_APK" | head -6
 ls -la out/
